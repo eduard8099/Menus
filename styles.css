@@ -1,0 +1,256 @@
+/* Estilos comunes */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f8f8;
+}
+
+header, footer {
+  text-align: center;
+  padding: 1em;
+  background-color: #222; /* match menu bg */
+  color: white;
+}
+
+h1 {
+  margin: 0.2em 0;
+}
+
+/* ==========================
+   Menú principal (.main-nav)
+   ========================== */
+.main-nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 10px 0; /* from .menu-desplegable padding */
+  background: #222; /* same dark bg */
+  margin: 0;
+}
+
+.main-nav li {
+  margin: 0 15px; /* same horizontal spacing as .dropdown */
+  position: relative; /* for submenu positioning */
+}
+
+.main-nav a {
+  color: #fff; /* white text */
+  padding: 10px 15px; /* same padding */
+  text-decoration: none;
+  display: block;
+  user-select: none;
+}
+
+.main-nav a:hover {
+  background-color: #555; /* submenu hover bg */
+}
+
+/* Submenu inside main-nav */
+.main-nav ul ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #333; /* submenu bg */
+  min-width: 160px;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+  z-index: 1000;
+  padding: 0;
+}
+
+.main-nav li:hover > ul {
+  display: block;
+}
+
+.main-nav ul ul li {
+  margin: 0;
+}
+
+.main-nav ul ul a {
+  color: #eee;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+}
+
+.main-nav ul ul a:hover {
+  background-color: #555;
+}
+
+/* ==========================
+   Menú horizontal (.menu-horizontal)
+   ========================== */
+.menu-horizontal ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 10px 0;
+  background: #222;
+  margin: 0;
+}
+
+.menu-horizontal li {
+  margin: 0 15px;
+  position: relative;
+}
+
+.menu-horizontal a {
+  color: #fff;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+  user-select: none;
+}
+
+.menu-horizontal a:hover {
+  background-color: #555;
+}
+
+.menu-horizontal ul ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #333;
+  min-width: 160px;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+  z-index: 1000;
+  padding: 0;
+}
+
+.menu-horizontal li:hover > ul {
+  display: block;
+}
+
+.menu-horizontal ul ul li {
+  margin: 0;
+}
+
+.menu-horizontal ul ul a {
+  color: #eee;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+}
+
+.menu-horizontal ul ul a:hover {
+  background-color: #555;
+}
+
+/* ==========================
+   Menú vertical (.menu-vertical)
+   ========================== */
+.menu-vertical {
+  width: 200px;
+  float: left;
+}
+
+.menu-vertical ul {
+  list-style: none;
+  padding: 0;
+  background: #222;
+  margin: 0;
+}
+
+.menu-vertical li {
+  position: relative;
+  margin: 0;
+}
+
+.menu-vertical li a {
+  display: block;
+  color: #fff;
+  padding: 10px 15px;
+  text-decoration: none;
+  user-select: none;
+}
+
+.menu-vertical li a:hover {
+  background-color: #555;
+}
+
+/* Vertical submenu */
+.menu-vertical ul ul {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%; /* submenu to the right */
+  background-color: #333;
+  min-width: 160px;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+  z-index: 1000;
+  padding: 0;
+}
+
+.menu-vertical li:hover > ul {
+  display: block;
+}
+
+.menu-vertical ul ul li {
+  margin: 0;
+}
+
+.menu-vertical ul ul a {
+  color: #eee;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+}
+
+.menu-vertical ul ul a:hover {
+  background-color: #555;
+}
+
+/* ==========================
+   Menú desplegable (.menu-desplegable)
+   ========================== */
+.menu-desplegable {
+  display: flex;
+  justify-content: center;
+  background-color: #222;
+  padding: 10px 0;
+}
+
+.menu-desplegable .dropdown {
+  position: relative;
+  margin: 0 15px;
+  cursor: pointer;
+}
+
+.menu-desplegable .dropdown > span {
+  color: #fff;
+  padding: 10px 15px;
+  display: inline-block;
+  user-select: none;
+}
+
+.menu-desplegable .dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #333;
+  min-width: 160px;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+  z-index: 1000;
+}
+
+.menu-desplegable .dropdown-content a {
+  color: #eee;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+}
+
+.menu-desplegable .dropdown-content a:hover {
+  background-color: #555;
+}
+
+.menu-desplegable .dropdown:hover .dropdown-content {
+  display: block;
+}
